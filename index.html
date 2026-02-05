@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hacker Linux Terminal</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="screen">
+      <section class="terminal" aria-label="Hacker terminal simulation">
+        <header class="terminal__header">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <p class="title">root@hacker:~</p>
+        </header>
+
+        <div id="output" class="terminal__output"></div>
+
+        <form id="commandForm" class="terminal__prompt" autocomplete="off">
+          <label for="commandInput" class="prompt-label">root@hacker:~#</label>
+          <input
+            id="commandInput"
+            name="command"
+            type="text"
+            placeholder="type a command (help)"
+            autofocus
+          />
+        </form>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
