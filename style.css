@@ -77,10 +77,6 @@ body {
   word-break: break-word;
 }
 
-.prompt-line::before {
-  content: "root@hacker:~# ";
-  color: var(--muted);
-}
 
 .error {
   color: var(--error);
